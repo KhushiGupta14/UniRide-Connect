@@ -1,0 +1,161 @@
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #2b8392, #034444);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-btn {
+  padding: 12px 25px;
+  background: white;
+  color: #2a5298;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+  padding: 80px 60px;
+  background: #f9f9f9;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-container img {
+  width: 400px;
+  border-radius: 12px;
+}
+
+.about-container h2 {
+  margin-bottom: 15px;
+}
+
+/* CONTACT SECTION */
+.contact {
+  padding: 80px 60px;
+  background: #f4f6f9;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.contact-info {
+  flex: 1;
+}
+
+.contact-info h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #1e3c72;
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.contact-details p {
+  margin-bottom: 8px;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Inter', sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #2a5298;
+}
+
+.contact-form button {
+  background: #2a5298;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #1e3c72;
+}
+
+/* FOOTER */
+.footer {
+  background: #1e3c72;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-content h3 {
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: #ffd369;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ddd;
+}

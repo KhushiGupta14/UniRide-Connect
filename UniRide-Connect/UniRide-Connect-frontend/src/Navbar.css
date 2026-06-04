@@ -1,0 +1,102 @@
+/* ================= NAVBAR ================= */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 60px;
+  background: linear-gradient(90deg, #14696d, #1c5575);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+/* NAV LINKS CONTAINER */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* REMOVE BULLETS */
+.nav-links li {
+  list-style: none;
+}
+
+/* COMMON LINK STYLE (INCLUDING LOGOUT) */
+.nav-links a,
+.nav-links button {
+  background: transparent;
+  border: none;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s ease;
+  font-family: inherit;
+}
+
+/* Hover underline animation */
+.nav-links a::after,
+.nav-links button::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background-color: #ffd369;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links button:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  color: #ffd369;
+}
+
+/* REGISTER BUTTON */
+.btn-primary {
+  background: #ffd369 !important;
+  color: #092a2c !important;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: white !important;
+}
+
+/* LOGIN BUTTON */
+.btn-outline {
+  border: 1px solid #ffd369;
+  padding: 8px 18px;
+  border-radius: 25px;
+  color: #ffd369 !important;
+}
+
+.btn-outline:hover {
+  background: #ffd369;
+  color: #092a2c !important;
+}
